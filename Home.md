@@ -15,7 +15,7 @@ This behavior-based app creates a nutrition plan based on your diet, energy, hab
   <tr>
     <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Alan Tsui<br />(<a href="mailto:student pace email id">at82411n@pace.edu</a>)</td>
     <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Angel Flores<br />(<a href="mailto:student pace email id">af84953n@pace.edu</a>)</td>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Erin Sorbella<br />(<a href="mailto:student pace email id">es30402p@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2026SA-TechDocs/blob/master/images/profile_pictures/Erin%20Sorbella.jpg" width="250"><br />Erin Sorbella<br />(<a href="mailto:student pace email id">es30402p@pace.edu</a>)</td>
   </tr>
   <tr>
     <td align="center" valign="center"><img src="https://github.com/htmw/2026SA-TechDocs/blob/master/images/profile_pictures/james-ambenge-profile.jpeg" width="250"><br />James Ambenge<br />(<a href="mailto:student pace email">ja86813n@pace.edu</a>)</td>
