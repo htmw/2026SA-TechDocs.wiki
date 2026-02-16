@@ -21,7 +21,7 @@ This behavior-based app creates a nutrition plan based on your diet, energy, hab
             (<a href="mailto:student pace email id">at82411n@pace.edu</a>)
         </td>
         <td align="center" valign="center">
-            <img src="Link to your teammate photo on github" width="250">
+            <img src="https://github.com/htmw/2026SA-TechDocs/blob/master/images/profile_pictures/angel_flores.jpeg" width="250">
             <br />
                 Angel Flores
             <br />
