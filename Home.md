@@ -51,8 +51,15 @@ For icons please refer - https://devicon.dev
     1. [View Deliverable 0 Presentation Slides as PDF](https://github.com/htmw/2026SA-TechDocs/blob/master/documents/powerpoint_presentations/sprint_0_presentation.pdf)
     2. <a id="raw-url" href="https://github.com/htmw/2026SA-TechDocs/raw/refs/heads/master/documents/powerpoint_presentations/sprint_0_presentation.pptx">Download Deliverable 0 Presentation Slides as PowerPoint</a>
 
+## Retrospectives
+### Sprint 0
+1. [Watch Retrospective 0](https://youtu.be/j5Q7Mi25ISk) | <a id="raw-url" href="https://github.com/htmw/2026SA-TechDocs/raw/refs/heads/master/videos/retrospectives/sprint_0_retrospective_presentation.mp4">Download Retrospective 0</a>
 
-### Team Working Agreement
+## Planning
+### Sprint 0
+1. [Watch Sprint 1 Planning](https://youtu.be/VmDX_v75gxU) | <a id="raw-url" href="https://github.com/htmw/2026SA-TechDocs/raw/refs/heads/master/videos/planning/sprint_1_planning_presentation.mp4">Download Sprint 1 Planning</a>
+
+## Team Working Agreement
 
 [Team Working Agreement as PDF](https://github.com/htmw/2026SA-TechDocs/blob/master/documents/working_agreement/working_agreement.pdf) | <a id="raw-url" href="https://github.com/htmw/2026SA-TechDocs/raw/refs/heads/master/documents/working_agreement/working_agreement.docx">Download Team Working Agreement as Word Document</a>
 
