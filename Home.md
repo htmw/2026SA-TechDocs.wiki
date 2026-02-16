@@ -52,7 +52,7 @@ This behavior-based app creates a nutrition plan based on your diet, energy, hab
                 Backend Developer
         </td>
         <td align="center" valign="center">
-            <img src="https://github.com/user-attachments/assets/1e914662-db93-4968-9247-5569e761fe43" width="250">
+            <img src="https://github.com/htmw/2026SA-TechDocs/blob/master/images/profile_pictures/qui_neubauer_picture.jpg" width="250">
             <br />
                 Qui Neubauer
             <br />
