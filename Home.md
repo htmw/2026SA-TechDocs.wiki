@@ -4,7 +4,8 @@
 
 # Project Description
 
-Your Project Description goes here.
+This behavior-based app creates a nutrition plan based on your diet, energy, habits, and overall lifestyle. The main focus of this app is to make you healthier, feel more energetic, and reach or maintain a target weight. You can login daily and track your food, energy, and cravings. 
+
 
 ***
 
