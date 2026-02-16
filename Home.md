@@ -7,6 +7,7 @@
 This behavior-based app creates a nutrition plan based on your diet, energy, habits, and overall lifestyle. The main focus of this app is to make you healthier, feel more energetic, and reach or maintain a target weight. You can login daily and track your food, energy, and cravings. 
 
 
+
 ***
 
 # Team Members
@@ -78,6 +79,7 @@ This behavior-based app creates a nutrition plan based on your diet, energy, hab
 
 NutriAI is a behavior-based nutrition assistant that helps users reach a fitness goal by combining profile setup, daily tracking, and adaptive recommendations. After profile creation, the app generates a personalized daily calorie + macro plan. Throughout the day, the user logs quick check-ins like “I’m Hungry” or “I’m Craving”, and NutriAI responds with suggestions that fit the user’s remaining calories/macros, time since last meal, and recent intake.
 
+<img src="https://github.com/htmw/2026SA-TechDocs/blob/master/images/product-design.png" width="300">
 
 ***
 
