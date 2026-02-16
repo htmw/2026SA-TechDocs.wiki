@@ -1,4 +1,4 @@
-# NutriAI - Pace University Capstone Project
+# NutriAI
 
 ***
 
@@ -13,7 +13,7 @@ This behavior-based app creates a nutrition plan based on your diet, energy, hab
 
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Alan Tsui<br />(<a href="mailto:student pace email id">at82411n@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2026SA-TechDocs/blob/master/images/profile_pictures/alan_picture.jpg" width="250"><br />Alan Tsui<br />(<a href="mailto:student pace email id">at82411n@pace.edu</a>)</td>
     <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Angel Flores<br />(<a href="mailto:student pace email id">af84953n@pace.edu</a>)</td>
     <td align="center" valign="center"><img src="https://github.com/htmw/2026SA-TechDocs/blob/master/images/profile_pictures/Erin%20Sorbella.jpg" width="250"><br />Erin Sorbella<br />(<a href="mailto:student pace email id">es30402p@pace.edu</a>)</td>
   </tr>
@@ -47,17 +47,14 @@ For icons please refer - https://devicon.dev
 
 ## Presentations (Sprint Reviews)
 ### Sprint 0 
-1a. [Watch Deliverable 0 Presentation Video]() | <a id="raw-url" href="">Download Deliverable 0 Presentation Video</a>
-<br />1b. [View Deliverable 0 Presentation Slides as PDF]() | <a id="raw-url" href="">Download Deliverable 0 Presentation Slides as PowerPoint</a>
+1. [Watch Deliverable 0 Presentation Video](https://youtu.be/kHFtsj4mfEo) | <a id="raw-url" href="https://github.com/htmw/2026SA-TechDocs/raw/refs/heads/master/videos/presentations/sprint_0_deliverable_presentation.mp4">Download Deliverable 0 Presentation Video</a>
+    1. [View Deliverable 0 Presentation Slides as PDF](https://github.com/htmw/2026SA-TechDocs/blob/master/documents/powerpoint_presentations/sprint_0_presentation.pdf)
+    2. <a id="raw-url" href="https://github.com/htmw/2026SA-TechDocs/raw/refs/heads/master/documents/powerpoint_presentations/sprint_0_presentation.pptx">Download Deliverable 0 Presentation Slides as PowerPoint</a>
 
-
-### Sprint Burndown Charts and Completed Tasks
-
-1. [Sprint 1 Completed Tasks]()
 
 ### Team Working Agreement
 
-[Team Working Agreement as PDF]() | <a id="raw-url" href="">Download Team Working Agreement as Word Document</a>
+[Team Working Agreement as PDF](https://github.com/htmw/2026SA-TechDocs/blob/master/documents/working_agreement/working_agreement.pdf) | <a id="raw-url" href="https://github.com/htmw/2026SA-TechDocs/raw/refs/heads/master/documents/working_agreement/working_agreement.docx">Download Team Working Agreement as Word Document</a>
 
 
 ***
