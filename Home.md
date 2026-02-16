@@ -35,9 +35,30 @@ An overview of how you are going to implement this project goes here
 
 # Languages and Tools
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" title="AWS" alt="AWS" width="120" height="120"/>&nbsp;
-
-For icons please refer - https://devicon.dev 
+<table style="width:100%" border="0" cellspacing="0" cellpadding="0">
+    <tr>
+        <td align="center" valign="center">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original-wordmark.svg" title="React" alt="React" width="120" height="120"/>
+        </td>
+        <td align="center" valign="center">          
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original-wordmark.svg" title="Next.js" alt="Next.js" width="120" height="120" />
+        </td>
+        <td align="center" valign="center">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original-wordmark.svg" title="MongoDB" alt="MongoDB" width="120" height="120" />
+        </td>
+    </tr>
+    <tr>
+        <td align="center" valign="center">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original-wordmark.svg" title="Python" alt="Python" width="120" height="120" />
+        </td>
+        <td align="center" valign="center">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vercel/vercel-original-wordmark.svg" title="Vercel" alt="Vercel" width="120" height="120" />
+        </td>
+        <td align="center" valign="center">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebase/firebase-original-wordmark.svg" title="Firebase" alt="Firebase" width="120" height="120" />
+        </td>
+    </tr>
+</table>
  
 ***
 
