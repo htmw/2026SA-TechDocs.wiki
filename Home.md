@@ -18,21 +18,27 @@ This behavior-based app creates a nutrition plan based on your diet, energy, hab
             <br />
                 Alan Tsui
             <br />
-            (<a href="mailto:student pace email id">at82411n@pace.edu</a>)
+                (<a href="mailto:student pace email id">at82411n@pace.edu</a>)
+            <br />
+                Team Lead / Full-Stack Developer
         </td>
         <td align="center" valign="center">
             <img src="https://github.com/htmw/2026SA-TechDocs/blob/master/images/profile_pictures/angel_flores.jpeg" width="250">
             <br />
                 Angel Flores
             <br />
-            (<a href="mailto:student pace email id">af84953n@pace.edu</a>)
+                (<a href="mailto:student pace email id">af84953n@pace.edu</a>)
+            <br />
+                AI/Backend Developer
         </td>
         <td align="center" valign="center">
             <img src="https://github.com/htmw/2026SA-TechDocs/blob/master/images/profile_pictures/Erin%20Sorbella.jpg" width="250">
             <br />
                 Erin Sorbella
             <br />
-            (<a href="mailto:student pace email id">es30402p@pace.edu</a>)
+                (<a href="mailto:student pace email id">es30402p@pace.edu</a>)
+            <br />
+                ML/Frontend Developer
         </td>
     </tr>
     <tr>
@@ -41,21 +47,27 @@ This behavior-based app creates a nutrition plan based on your diet, energy, hab
             <br />
                 James Ambenge
             <br />
-            (<a href="mailto:student pace email">ja86813n@pace.edu</a>)
+                (<a href="mailto:student pace email">ja86813n@pace.edu</a>)
+            <br />
+                Backend Developer
         </td>
         <td align="center" valign="center">
             <img src="https://github.com/user-attachments/assets/1e914662-db93-4968-9247-5569e761fe43" width="250">
             <br />
                 Qui Neubauer
             <br />
-            (<a href="mailto:student pace email id">qn60536n@pace.edu</a>)
+                (<a href="mailto:student pace email id">qn60536n@pace.edu</a>)
+            <br />
+                Full-Stack Developer
         </td>
         <td align="center" valign="center">
             <img src="https://github.com/htmw/2026SA-TechDocs/blob/master/images/profile_pictures/saba_picture.png" width="250">
             <br />
                 Saba Alam
             <br />
-            (<a href="mailto:student pace email id">sa51112n@pace.edu</a>)
+                (<a href="mailto:student pace email id">sa51112n@pace.edu</a>)
+            <br />
+                Project Manager / Tester
         </td> 
     </tr>
 </table>
