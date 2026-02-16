@@ -12,22 +12,57 @@ This behavior-based app creates a nutrition plan based on your diet, energy, hab
 # Team Members
 
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
-  <tr>
-    <td align="center" valign="center"><img src="https://github.com/htmw/2026SA-TechDocs/blob/master/images/profile_pictures/alan_picture.jpg" width="250"><br />Alan Tsui<br />(<a href="mailto:student pace email id">at82411n@pace.edu</a>)</td>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Angel Flores<br />(<a href="mailto:student pace email id">af84953n@pace.edu</a>)</td>
-    <td align="center" valign="center"><img src="https://github.com/htmw/2026SA-TechDocs/blob/master/images/profile_pictures/Erin%20Sorbella.jpg" width="250"><br />Erin Sorbella<br />(<a href="mailto:student pace email id">es30402p@pace.edu</a>)</td>
-  </tr>
-  <tr>
-    <td align="center" valign="center"><img src="https://github.com/htmw/2026SA-TechDocs/blob/master/images/profile_pictures/james-ambenge-profile.jpeg" width="250"><br />James Ambenge<br />(<a href="mailto:student pace email">ja86813n@pace.edu</a>)</td>
-    <td align="center" valign="center"><img src="https://github.com/user-attachments/assets/1e914662-db93-4968-9247-5569e761fe43" width="250"><br />Qui Neubauer<br />(<a href="mailto:student pace email id">qn60536n@pace.edu</a>)</td>
-    <td align="center" valign="center"><img src="https://github.com/htmw/2026SA-TechDocs/blob/master/images/profile_pictures/saba_picture.png" width="250"><br />Saba Alam<br />(<a href="mailto:student pace email id">sa51112n@pace.edu</a>)</td> 
-  </tr>
+    <tr>
+        <td align="center" valign="center">
+            <img src="https://github.com/htmw/2026SA-TechDocs/blob/master/images/profile_pictures/alan_picture.jpg" width="250">
+            <br />
+                Alan Tsui
+            <br />
+            (<a href="mailto:student pace email id">at82411n@pace.edu</a>)
+        </td>
+        <td align="center" valign="center">
+            <img src="Link to your teammate photo on github" width="250">
+            <br />
+                Angel Flores
+            <br />
+            (<a href="mailto:student pace email id">af84953n@pace.edu</a>)
+        </td>
+        <td align="center" valign="center">
+            <img src="https://github.com/htmw/2026SA-TechDocs/blob/master/images/profile_pictures/Erin%20Sorbella.jpg" width="250">
+            <br />
+                Erin Sorbella
+            <br />
+            (<a href="mailto:student pace email id">es30402p@pace.edu</a>)
+        </td>
+    </tr>
+    <tr>
+        <td align="center" valign="center">
+            <img src="https://github.com/htmw/2026SA-TechDocs/blob/master/images/profile_pictures/james-ambenge-profile.jpeg" width="250">
+            <br />
+                James Ambenge
+            <br />
+            (<a href="mailto:student pace email">ja86813n@pace.edu</a>)
+        </td>
+        <td align="center" valign="center">
+            <img src="https://github.com/user-attachments/assets/1e914662-db93-4968-9247-5569e761fe43" width="250">
+            <br />
+                Qui Neubauer
+            <br />
+            (<a href="mailto:student pace email id">qn60536n@pace.edu</a>)
+        </td>
+        <td align="center" valign="center">
+            <img src="https://github.com/htmw/2026SA-TechDocs/blob/master/images/profile_pictures/saba_picture.png" width="250">
+            <br />
+                Saba Alam
+            <br />
+            (<a href="mailto:student pace email id">sa51112n@pace.edu</a>)
+        </td> 
+    </tr>
 </table>
 
 ***
 
 # Project Design
-
 
 An overview of how you are going to implement this project goes here
 
