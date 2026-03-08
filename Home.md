@@ -50,7 +50,7 @@ This behavior-based app creates a nutrition plan based on your diet, energy, hab
             <br />
                 (<a href="mailto:student pace email">ja86813n@pace.edu</a>)
             <br />
-                Backend Developer
+                Full-Stack Developer
         </td>
         <td align="center" valign="center">
             <img src="https://github.com/htmw/2026SA-TechDocs/blob/master/images/profile_pictures/qui_neubauer_picture.jpg" width="250">
