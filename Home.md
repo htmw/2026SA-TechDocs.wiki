@@ -125,7 +125,10 @@ NutriAI is a behavior-based nutrition assistant that helps users reach a fitness
 ### Sprint 1
 1. [Watch Deliverable 1 Presentation Video](https://youtu.be/kHFtsj4mfEo) | <a id="raw-url" href="https://github.com/htmw/2026SA-TechDocs/raw/refs/heads/master/videos/presentations/sprint_0_deliverable_presentation.mp4">Download Deliverable 1 Presentation Video</a>
     1. [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/2026SA-TechDocs/blob/master/documents/powerpoint_presentations/sprint_0_presentation.pdf)
-    2. <a id="raw-url" href="https://github.com/htmw/2026SA-TechDocs/raw/refs/heads/master/documents/powerpoint_presentations/sprint_0_presentation.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
+    2. <a id="raw-url" href="https://github.com/htmw/2026SA-TechDocs/raw/refs/heads/master/documents/powerpoint_presentations/sprint_0_presentation.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a> 
+    3. <a id="raw-url" href="https://github.com/htmw/2026SA-TechDocs/raw/refs/heads/master/documents/powerpoint_presentations/sprint_0_presentation.pptx">Link to Prototype</a> 
+    4. <a id="raw-url" href="https://github.com/htmw/2026SA-TechDocs/raw/refs/heads/master/documents/powerpoint_presentations/sprint_0_presentation.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a> 
+
 
 ## Retrospectives
 ### Sprint 0
