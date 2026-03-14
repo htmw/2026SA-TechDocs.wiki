@@ -131,20 +131,16 @@ NutriAI is a behavior-based nutrition assistant that helps users reach a fitness
 ### Sprint 0
 1. [Watch Retrospective 0](https://youtu.be/j5Q7Mi25ISk) | <a id="raw-url" href="https://github.com/htmw/2026SA-TechDocs/raw/refs/heads/master/videos/retrospectives/sprint_0_retrospective_presentation.mp4">Download Retrospective 0</a>
 
-## Planning
-### Sprint 0
-1. [Watch Sprint 1 Planning](https://youtu.be/VmDX_v75gxU) | <a id="raw-url" href="https://github.com/htmw/2026SA-TechDocs/raw/refs/heads/master/videos/planning/sprint_1_planning_presentation.mp4">Download Sprint 1 Planning</a>
-
-
-
-
-## Retrospectives
 ### Sprint 1
 1. [Watch Retrospective 0](https://youtu.be/j5Q7Mi25ISk) | <a id="raw-url" href="https://github.com/htmw/2026SA-TechDocs/raw/refs/heads/master/videos/retrospectives/sprint_0_retrospective_presentation.mp4">Download Retrospective 1</a>
 
 ## Planning
-### Sprint 1
+### Sprint 0
 1. [Watch Sprint 1 Planning](https://youtu.be/VmDX_v75gxU) | <a id="raw-url" href="https://github.com/htmw/2026SA-TechDocs/raw/refs/heads/master/videos/planning/sprint_1_planning_presentation.mp4">Download Sprint 1 Planning</a>
+
+1. [Watch Sprint 1 Planning](https://youtu.be/VmDX_v75gxU) | <a id="raw-url" href="https://github.com/htmw/2026SA-TechDocs/raw/refs/heads/master/videos/planning/sprint_1_planning_presentation.mp4">Download Sprint 1 Planning</a>
+
+
 
 ## Team Working Agreement
 
