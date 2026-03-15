@@ -137,7 +137,7 @@ NutriAI is a behavior-based nutrition assistant that helps users reach a fitness
 5. Source Code
     1. [GitHub](https://github.com/htmw/2026SA-TechDocs/tree/sprint-1-source)
 
-### Sprint 2
+<!-- ### Sprint 2
 1. Presentation Video
     1. [Youtube]()
     2. [MP4]()
@@ -150,9 +150,9 @@ NutriAI is a behavior-based nutrition assistant that helps users reach a fitness
 4. Prototype (Live Website)
     1. [Link]()
 5. Source Code
-    1. [GitHub]()
+    1. [GitHub]() -->
 
-### Sprint 3
+<!-- ### Sprint 3
 1. Presentation Video
     1. [Youtube]()
     2. [MP4]()
@@ -165,7 +165,7 @@ NutriAI is a behavior-based nutrition assistant that helps users reach a fitness
 4. Prototype (Live Website)
     1. [Link]()
 5. Source Code
-    1. [GitHub]()
+    1. [GitHub]() -->
 
 
 ## Retrospectives
