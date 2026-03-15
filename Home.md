@@ -110,6 +110,29 @@ NutriAI is a behavior-based nutrition assistant that helps users reach a fitness
  
 ***
 
+<!-- # NutriAI Final Artifacts -->
+
+<!-- ## Final MVP Demo Video
+1. [YouTube]()
+2. [MP4]() -->
+
+<!-- ## Application Manuals -->
+
+<!-- ### User Manual
+1. [PDF]()
+2. [Word Doc]()
+
+### Deployment Manual
+1. [PDF]()
+2. [Word Doc]()
+
+### API Documentation
+1. [PDF]()
+2. [Word Doc]() -->
+
+<!-- ### NutriAI Technical Paper
+1. [PDF]()
+2. [Word Doc]() -->
 
 # CS691 - Spring 2026 Deliverables
 
@@ -159,12 +182,12 @@ NutriAI is a behavior-based nutrition assistant that helps users reach a fitness
 2. Presentation Slides
     1. [PDF]()
     1. [PPTX]()
-3. Demo Video
+3. MVP Video
     1. [Youtube]()
     2. [MP4]()
-4. Prototype (Live Website)
+4. MVP (Live Website)
     1. [Link]()
-5. Source Code
+5. MVP Source Code
     1. [GitHub]() -->
 
 ## Sprint Burndown Charts and Completed Tasks
@@ -185,10 +208,7 @@ NutriAI is a behavior-based nutrition assistant that helps users reach a fitness
 1. Sprint 2
     1. [YouTube](https://www.youtube.com/watch?v=22znPGG4qUc)
     2. [MP4](https://github.com/htmw/2026SA-TechDocs/raw/refs/heads/master/videos/presentations/sprint_1_deliverable_presentation.mp4)
-<!-- 1. Sprint 2
-    1. [YouTube]()
-    2. [MP4]()
-1. Sprint 3
+<!-- 1. Sprint 3
     1. [YouTube]()
     2. [MP4]() -->
 
