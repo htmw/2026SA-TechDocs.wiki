@@ -6,8 +6,6 @@
 
 This behavior-based app creates a nutrition plan based on your diet, energy, habits, and overall lifestyle. The main focus of this app is to make you healthier, feel more energetic, and reach or maintain a target weight. You can login daily and track your food, energy, and cravings. 
 
-
-
 ***
 
 # Team Members
@@ -115,52 +113,99 @@ NutriAI is a behavior-based nutrition assistant that helps users reach a fitness
 
 # CS691 - Spring 2026 Deliverables
 
-
 ## Presentations (Sprint Reviews)
 ### Sprint 0 
-1. [Watch Deliverable 0 Presentation Video](https://youtu.be/kHFtsj4mfEo) | <a id="raw-url" href="https://github.com/htmw/2026SA-TechDocs/raw/refs/heads/master/videos/presentations/sprint_0_deliverable_presentation.mp4">Download Deliverable 0 Presentation Video</a>
-    1. [View Deliverable 0 Presentation Slides as PDF](https://github.com/htmw/2026SA-TechDocs/blob/master/documents/powerpoint_presentations/sprint_0_presentation.pdf)
-    2. <a id="raw-url" href="https://github.com/htmw/2026SA-TechDocs/raw/refs/heads/master/documents/powerpoint_presentations/sprint_0_presentation.pptx">Download Deliverable 0 Presentation Slides as PowerPoint</a>
+1. Presentation Video
+    1. [Youtube](https://youtu.be/kHFtsj4mfEo)
+    2. [MP4](https://github.com/htmw/2026SA-TechDocs/raw/refs/heads/master/videos/presentations/sprint_0_deliverable_presentation.mp4)
+2. Presentation Slides
+    1. [PDF](https://github.com/htmw/2026SA-TechDocs/blob/master/documents/powerpoint_presentations/sprint_0_presentation.pdf)
+    1. [PPTX](https://github.com/htmw/2026SA-TechDocs/raw/refs/heads/master/documents/powerpoint_presentations/sprint_0_presentation.pptx)
 
 ### Sprint 1
-1. [Watch Deliverable 1 Presentation Video](https://youtu.be/kHFtsj4mfEo) | <a id="raw-url" href="https://github.com/htmw/2026SA-TechDocs/raw/refs/heads/master/videos/presentations/sprint_0_deliverable_presentation.mp4">Download Deliverable 1 Presentation Video</a>
-    1. [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/2026SA-TechDocs/blob/master/documents/powerpoint_presentations/sprint_0_presentation.pdf)
-    2. <a id="raw-url" href="https://github.com/htmw/2026SA-TechDocs/raw/refs/heads/master/documents/powerpoint_presentations/sprint_0_presentation.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a> 
-    3. <a id="raw-url" href="https://github.com/htmw/2026SA-TechDocs/raw/refs/heads/master/documents/powerpoint_presentations/sprint_0_presentation.pptx">Link to Prototype</a> 
-    4. <a id="raw-url" href="https://github.com/htmw/2026SA-TechDocs/raw/refs/heads/master/documents/powerpoint_presentations/sprint_0_presentation.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
-    5. <a id="raw-url" href="https://github.com/htmw/2026SA-TechDocs/raw/refs/heads/master/documents/powerpoint_presentations/sprint_0_presentation.pptx">Watch Sprint 1 Demo Video</a>
-    6. <a id="raw-url" href="https://github.com/htmw/2026SA-TechDocs/raw/refs/heads/master/documents/powerpoint_presentations/sprint_0_presentation.pptx">Sprint 1 Source Code</a>
+1. Presentation Video
+    1. [Youtube](https://www.youtube.com/watch?v=QaAh9tZwDRc)
+    2. [MP4](https://github.com/htmw/2026SA-TechDocs/raw/refs/heads/master/videos/presentations/sprint_1_deliverable_presentation.mp4)
+2. Presentation Slides
+    1. [PDF](https://github.com/htmw/2026SA-TechDocs/blob/master/documents/powerpoint_presentations/sprint_1_presentation.pdf)
+    1. [PPTX](https://github.com/htmw/2026SA-TechDocs/raw/refs/heads/master/documents/powerpoint_presentations/sprint_1_presentation.pptx)
+3. Demo Video
+    1. [Youtube](https://www.youtube.com/watch?v=SjOcPUV2Uqw)
+    2. [MP4](https://github.com/htmw/2026SA-TechDocs/raw/refs/heads/master/videos/demo/sprint_1_demo_presentation.mp4)
+4. Prototype (Live Website)
+    1. [Link](https://2026-sa-tech-docs.vercel.app/)
+5. Source Code
+    1. [GitHub](https://github.com/htmw/2026SA-TechDocs/tree/sprint-1-source)
+
+### Sprint 2
+1. Presentation Video
+    1. [Youtube]()
+    2. [MP4]()
+2. Presentation Slides
+    1. [PDF]()
+    1. [PPTX]()
+3. Demo Video
+    1. [Youtube]()
+    2. [MP4]()
+4. Prototype (Live Website)
+    1. [Link]()
+5. Source Code
+    1. [GitHub]()
+
+### Sprint 3
+1. Presentation Video
+    1. [Youtube]()
+    2. [MP4]()
+2. Presentation Slides
+    1. [PDF]()
+    1. [PPTX]()
+3. Demo Video
+    1. [Youtube]()
+    2. [MP4]()
+4. Prototype (Live Website)
+    1. [Link]()
+5. Source Code
+    1. [GitHub]()
 
 
 ## Retrospectives
-### Sprint 0
-1. [Watch Retrospective 0](https://youtu.be/j5Q7Mi25ISk) | <a id="raw-url" href="https://github.com/htmw/2026SA-TechDocs/raw/refs/heads/master/videos/retrospectives/sprint_0_retrospective_presentation.mp4">Download Retrospective 0</a>
-
-### Sprint 1
-1. [Watch Retrospective 1](https://youtu.be/j5Q7Mi25ISk) | <a id="raw-url" href="https://github.com/htmw/2026SA-TechDocs/raw/refs/heads/master/videos/retrospectives/sprint_0_retrospective_presentation.mp4">Download Retrospective 1</a>
+1. Sprint 0
+    1. [YouTube](https://youtu.be/j5Q7Mi25ISk)
+    2. [MP4](https://github.com/htmw/2026SA-TechDocs/raw/refs/heads/master/videos/retrospectives/sprint_0_retrospective_presentation.mp4)
+1. Sprint 1
+    1. [YouTube](https://www.youtube.com/watch?v=hZVoyjg_REM)
+    2. [MP4](https://github.com/htmw/2026SA-TechDocs/raw/refs/heads/master/videos/retrospectives/sprint_1_retrospective_presentation.mp4)
+<!-- 1. Sprint 2
+    1. [YouTube]()
+    2. [MP4]() -->
+<!-- 1. Sprint 3
+    1. [YouTube]()
+    2. [MP4]() -->
 
 ## Planning
-### Sprint 0
-1. [Watch Sprint 0 Planning](https://youtu.be/VmDX_v75gxU) | <a id="raw-url" href="https://github.com/htmw/2026SA-TechDocs/raw/refs/heads/master/videos/planning/sprint_1_planning_presentation.mp4">Download Sprint 0 Planning</a>
-
-### Sprint 1
-1. [Watch Sprint 1 Planning](https://youtu.be/VmDX_v75gxU) | <a id="raw-url" href="https://github.com/htmw/2026SA-TechDocs/raw/refs/heads/master/videos/planning/sprint_1_planning_presentation.mp4">Download Sprint 1 Planning</a>
+1. Sprint 1
+    1. [YouTube](https://youtu.be/VmDX_v75gxU)
+    2. [MP4](https://github.com/htmw/2026SA-TechDocs/raw/refs/heads/master/videos/planning/sprint_1_planning_presentation.mp4)
+1. Sprint 2
+    1. [YouTube](https://www.youtube.com/watch?v=22znPGG4qUc)
+    2. [MP4](https://github.com/htmw/2026SA-TechDocs/raw/refs/heads/master/videos/presentations/sprint_1_deliverable_presentation.mp4)
+<!-- 1. Sprint 2
+    1. [YouTube]()
+    2. [MP4]()
+1. Sprint 3
+    1. [YouTube]()
+    2. [MP4]() -->
 
 
 
 ## Team Working Agreement
-
-[Team Working Agreement as PDF](https://github.com/htmw/2026SA-TechDocs/blob/master/documents/working_agreement/working_agreement.pdf) | <a id="raw-url" href="https://github.com/htmw/2026SA-TechDocs/raw/refs/heads/master/documents/working_agreement/working_agreement.docx">Download Team Working Agreement as Word Document</a>
-
+1. [PDF](https://github.com/htmw/2026SA-TechDocs/blob/master/documents/working_agreement/working_agreement.pdf)
+2. [Word Doc](https://github.com/htmw/2026SA-TechDocs/raw/refs/heads/master/documents/working_agreement/working_agreement.docx)
 
 ***
-
-
 ## Additional Project Artifacts
 
 ### Product Personas
-[Persona 1]()
-<br/>
-[Persona 2]()
-<br/> 
-[Persona 3]()
+1. [Persona 1](https://github.com/htmw/2026SA-TechDocs/blob/master/images/personas/persona_1.png)
+2. [Persona 2](https://github.com/htmw/2026SA-TechDocs/blob/master/images/personas/persona_2.png)
+3. [Persona 3](https://github.com/htmw/2026SA-TechDocs/blob/master/images/personas/persona_3.png)
