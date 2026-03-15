@@ -167,20 +167,16 @@ NutriAI is a behavior-based nutrition assistant that helps users reach a fitness
 5. Source Code
     1. [GitHub]() -->
 
-
-## Retrospectives
-1. Sprint 0
-    1. [YouTube](https://youtu.be/j5Q7Mi25ISk)
-    2. [MP4](https://github.com/htmw/2026SA-TechDocs/raw/refs/heads/master/videos/retrospectives/sprint_0_retrospective_presentation.mp4)
+## Sprint Burndown Charts and Completed Tasks
 1. Sprint 1
-    1. [YouTube](https://www.youtube.com/watch?v=hZVoyjg_REM)
-    2. [MP4](https://github.com/htmw/2026SA-TechDocs/raw/refs/heads/master/videos/retrospectives/sprint_1_retrospective_presentation.mp4)
+    1. [Completed Tasks](https://github.com/htmw/2026SA-TechDocs/blob/master/images/charts/sprint_1_completed_tasks.png)
+    2. [Burndown Chart](https://github.com/htmw/2026SA-TechDocs/blob/master/images/charts/sprint_1_burndown_chart.png)
 <!-- 1. Sprint 2
-    1. [YouTube]()
-    2. [MP4]() -->
+    1. [Completed Tasks]()
+    2. [Burndown Chart]() -->
 <!-- 1. Sprint 3
-    1. [YouTube]()
-    2. [MP4]() -->
+    1. [Completed Tasks]()
+    2. [Burndown Chart]() -->
 
 ## Planning
 1. Sprint 1
@@ -196,11 +192,32 @@ NutriAI is a behavior-based nutrition assistant that helps users reach a fitness
     1. [YouTube]()
     2. [MP4]() -->
 
+## Retrospectives
+1. Sprint 0
+    1. [YouTube](https://youtu.be/j5Q7Mi25ISk)
+    2. [MP4](https://github.com/htmw/2026SA-TechDocs/raw/refs/heads/master/videos/retrospectives/sprint_0_retrospective_presentation.mp4)
+1. Sprint 1
+    1. [YouTube](https://www.youtube.com/watch?v=hZVoyjg_REM)
+    2. [MP4](https://github.com/htmw/2026SA-TechDocs/raw/refs/heads/master/videos/retrospectives/sprint_1_retrospective_presentation.mp4)
+<!-- 1. Sprint 2
+    1. [YouTube]()
+    2. [MP4]() -->
+<!-- 1. Sprint 3
+    1. [YouTube]()
+    2. [MP4]() -->
+
 
 
 ## Team Working Agreement
 1. [PDF](https://github.com/htmw/2026SA-TechDocs/blob/master/documents/working_agreement/working_agreement.pdf)
 2. [Word Doc](https://github.com/htmw/2026SA-TechDocs/raw/refs/heads/master/documents/working_agreement/working_agreement.docx)
+
+## Diagrams
+1. [Architecture Diagram](https://github.com/htmw/2026SA-TechDocs/blob/master/images/diagrams/architecture_diagram.png)
+2. [Context Diagram](https://github.com/htmw/2026SA-TechDocs/blob/master/images/diagrams/context_diagram.png)
+3. [ER Diagram](https://github.com/htmw/2026SA-TechDocs/blob/master/images/diagrams/er_diagram.png)
+4. [Sequence Diagram](https://github.com/htmw/2026SA-TechDocs/blob/master/images/diagrams/sequence_diagram.png)
+5. [State Diagram](https://github.com/htmw/2026SA-TechDocs/blob/master/images/diagrams/state_diagram.png)
 
 ***
 ## Additional Project Artifacts
@@ -209,3 +226,25 @@ NutriAI is a behavior-based nutrition assistant that helps users reach a fitness
 1. [Persona 1](https://github.com/htmw/2026SA-TechDocs/blob/master/images/personas/persona_1.png)
 2. [Persona 2](https://github.com/htmw/2026SA-TechDocs/blob/master/images/personas/persona_2.png)
 3. [Persona 3](https://github.com/htmw/2026SA-TechDocs/blob/master/images/personas/persona_3.png)
+
+### User Stories
+1. Sprint 1
+    1. [PDF](https://github.com/htmw/2026SA-TechDocs/blob/master/documents/user_stories/sprint_1_user_stories.pdf)
+    2. [Excel](https://github.com/htmw/2026SA-TechDocs/raw/refs/heads/master/documents/user_stories/sprint_1_user_stories.xlsx)
+<!-- 1. Sprint 2
+    1. [PDF]()
+    2. [Excel]() -->
+<!-- 1. Sprint 3
+    1. [PDF]()
+    2. [Excel]() -->
+
+### Test Cases
+1. Sprint 1
+    1. [PDF](https://github.com/htmw/2026SA-TechDocs/blob/master/documents/test_cases/sprint_1_test_cases.pdf)
+    2. [Excel](https://github.com/htmw/2026SA-TechDocs/raw/refs/heads/master/documents/test_cases/sprint_1_test_cases.xlsx)
+<!-- 1. Sprint 2
+    1. [PDF]()
+    2. [Excel]() -->
+<!-- 1. Sprint 3
+    1. [PDF]()
+    2. [Excel]() -->
