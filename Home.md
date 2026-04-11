@@ -106,6 +106,11 @@ NutriAI is a behavior-based nutrition assistant that helps users reach a fitness
             <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebase/firebase-original-wordmark.svg" title="Firebase" alt="Firebase" width="120" height="120" />
         </td>
     </tr>
+    <tr>
+        <td align="center" valign="center">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-plain-wordmark.svg" title="Python" alt="Python" width="120" height="120" />
+        </td>
+    </tr>
 </table>
  
 ***
