@@ -17,7 +17,7 @@ This behavior-based app creates a nutrition plan based on your diet, energy, hab
             <br />
                 Alan Tsui
             <br />
-                (<a href="mailto:student pace email id">at82411n@pace.edu</a>)
+                (<a href="mailto:at82411n@pace.edu">at82411n@pace.edu</a>)
             <br />
                 Team Lead / Full-Stack Developer
         </td>
@@ -26,7 +26,7 @@ This behavior-based app creates a nutrition plan based on your diet, energy, hab
             <br />
                 Angel Flores
             <br />
-                (<a href="mailto:student pace email id">af84953n@pace.edu</a>)
+                (<a href="mailto:af84953n@pace.edu">af84953n@pace.edu</a>)
             <br />
                 AI/Backend Developer
         </td>
@@ -35,7 +35,7 @@ This behavior-based app creates a nutrition plan based on your diet, energy, hab
             <br />
                 Erin Sorbella
             <br />
-                (<a href="mailto:student pace email id">es30402p@pace.edu</a>)
+                (<a href="mailto:es30402p@pace.edu">es30402p@pace.edu</a>)
             <br />
                 ML/Frontend Developer
         </td>
@@ -46,7 +46,7 @@ This behavior-based app creates a nutrition plan based on your diet, energy, hab
             <br />
                 James Ambenge
             <br />
-                (<a href="mailto:student pace email">ja86813n@pace.edu</a>)
+                (<a href="mailto:ja86813n@pace.edu">ja86813n@pace.edu</a>)
             <br />
                 Full-Stack Developer
         </td>
@@ -55,7 +55,7 @@ This behavior-based app creates a nutrition plan based on your diet, energy, hab
             <br />
                 Qui Neubauer
             <br />
-                (<a href="mailto:student pace email id">qn60536n@pace.edu</a>)
+                (<a href="mailto:qn60536n@pace.edu">qn60536n@pace.edu</a>)
             <br />
                 Full-Stack Developer
         </td>
@@ -64,7 +64,7 @@ This behavior-based app creates a nutrition plan based on your diet, energy, hab
             <br />
                 Saba Alam
             <br />
-                (<a href="mailto:student pace email id">sa51112n@pace.edu</a>)
+                (<a href="mailto:sa51112n@pace.edu">sa51112n@pace.edu</a>)
             <br />
                 Project Manager / Tester
         </td> 
@@ -110,13 +110,13 @@ NutriAI is a behavior-based nutrition assistant that helps users reach a fitness
  
 ***
 
-<!-- # NutriAI Final Artifacts -->
+# NutriAI Final Artifacts
 
 <!-- ## Final MVP Demo Video
 1. [YouTube]()
 2. [MP4]() -->
 
-<!-- ## Application Manuals -->
+## Application Manuals
 
 <!-- ### User Manual
 1. [PDF]()
@@ -130,9 +130,9 @@ NutriAI is a behavior-based nutrition assistant that helps users reach a fitness
 1. [PDF]()
 2. [Word Doc]() -->
 
-<!-- ### NutriAI Technical Paper
+### NutriAI Technical Paper
 1. [PDF]()
-2. [Word Doc]() -->
+2. [Word Doc]()
 
 # CS691 - Spring 2026 Deliverables
 
@@ -160,46 +160,46 @@ NutriAI is a behavior-based nutrition assistant that helps users reach a fitness
 5. Source Code
     1. [GitHub](https://github.com/htmw/2026SA-TechDocs/tree/sprint-1-source)
 
-<!-- ### Sprint 2
+### Sprint 2
 1. Presentation Video
-    1. [Youtube]()
-    2. [MP4]()
+    1. [Youtube](https://www.youtube.com/watch?v=NI4_xsT5Z_w)
+    2. [MP4](https://github.com/htmw/2026SA-TechDocs/raw/refs/heads/master/videos/presentations/sprint_2_deliverable_presentation.mp4)
 2. Presentation Slides
-    1. [PDF]()
-    1. [PPTX]()
+    1. [PDF](https://github.com/htmw/2026SA-TechDocs/blob/master/documents/powerpoint_presentations/sprint_2_presentation.pdf)
+    1. [PPTX](https://github.com/htmw/2026SA-TechDocs/raw/refs/heads/master/documents/powerpoint_presentations/sprint_2_presentation.pptx)
 3. Demo Video
-    1. [Youtube]()
-    2. [MP4]()
+    1. [Youtube](https://www.youtube.com/watch?v=G4ybVTgAwbI)
+    2. [MP4](https://github.com/htmw/2026SA-TechDocs/raw/refs/heads/master/videos/demo/sprint_2_demo_presentation.mp4)
 4. Prototype (Live Website)
-    1. [Link]()
+    1. [Link](https://2026-sa-tech-docs.vercel.app/)
 5. Source Code
-    1. [GitHub]() -->
+    1. [GitHub](https://github.com/htmw/2026SA-TechDocs/tree/sprint-2-source)
 
 <!-- ### Sprint 3
 1. Presentation Video
-    1. [Youtube]()
-    2. [MP4]()
+    1. [Youtube](https://www.youtube.com/watch?v=NI4_xsT5Z_w)
+    2. [MP4](https://github.com/htmw/2026SA-TechDocs/raw/refs/heads/master/videos/presentations/sprint_3_deliverable_presentation.mp4)
 2. Presentation Slides
-    1. [PDF]()
-    1. [PPTX]()
+    1. [PDF](https://github.com/htmw/2026SA-TechDocs/blob/master/documents/powerpoint_presentations/sprint_3_presentation.pdf)
+    1. [PPTX](https://github.com/htmw/2026SA-TechDocs/raw/refs/heads/master/documents/powerpoint_presentations/sprint_3_presentation.pptx)
 3. MVP Video
     1. [Youtube]()
-    2. [MP4]()
+    2. [MP4](https://github.com/htmw/2026SA-TechDocs/raw/refs/heads/master/videos/demo/sprint_3_demo_presentation.mp4)
 4. MVP (Live Website)
-    1. [Link]()
+    1. [Link](https://2026-sa-tech-docs.vercel.app/)
 5. MVP Source Code
-    1. [GitHub]() -->
+    1. [GitHub](https://github.com/htmw/2026SA-TechDocs/tree/sprint-3-source) -->
 
 ## Sprint Burndown Charts and Completed Tasks
 1. Sprint 1
     1. [Completed Tasks](https://github.com/htmw/2026SA-TechDocs/blob/master/images/charts/sprint_1_completed_tasks.png)
     2. [Burndown Chart](https://github.com/htmw/2026SA-TechDocs/blob/master/images/charts/sprint_1_burndown_chart.png)
-<!-- 1. Sprint 2
-    1. [Completed Tasks]()
-    2. [Burndown Chart]() -->
+1. Sprint 2
+    1. [Completed Tasks](https://github.com/htmw/2026SA-TechDocs/blob/master/images/charts/sprint_2_completed_tasks.png)
+    2. [Burndown Chart](https://github.com/htmw/2026SA-TechDocs/blob/master/images/charts/sprint_2_burndown_chart.png)
 <!-- 1. Sprint 3
-    1. [Completed Tasks]()
-    2. [Burndown Chart]() -->
+    1. [Completed Tasks](https://github.com/htmw/2026SA-TechDocs/blob/master/images/charts/sprint_3_completed_tasks.png)
+    2. [Burndown Chart](https://github.com/htmw/2026SA-TechDocs/blob/master/images/charts/sprint_3_burndown_chart.png) -->
 
 ## Planning
 1. Sprint 1
@@ -207,10 +207,10 @@ NutriAI is a behavior-based nutrition assistant that helps users reach a fitness
     2. [MP4](https://github.com/htmw/2026SA-TechDocs/raw/refs/heads/master/videos/planning/sprint_1_planning_presentation.mp4)
 1. Sprint 2
     1. [YouTube](https://www.youtube.com/watch?v=22znPGG4qUc)
-    2. [MP4](https://github.com/htmw/2026SA-TechDocs/raw/refs/heads/master/videos/presentations/sprint_1_deliverable_presentation.mp4)
-<!-- 1. Sprint 3
-    1. [YouTube]()
-    2. [MP4]() -->
+    2. [MP4](https://github.com/htmw/2026SA-TechDocs/raw/refs/heads/master/videos/planning/sprint_2_planning_presentation.mp4)
+1. Sprint 3
+    1. [YouTube](https://www.youtube.com/watch?v=CozKtO1amsE)
+    2. [MP4](https://github.com/htmw/2026SA-TechDocs/raw/refs/heads/master/videos/planning/sprint_3_planning_presentation.mp4)
 
 ## Retrospectives
 1. Sprint 0
@@ -219,12 +219,12 @@ NutriAI is a behavior-based nutrition assistant that helps users reach a fitness
 1. Sprint 1
     1. [YouTube](https://www.youtube.com/watch?v=hZVoyjg_REM)
     2. [MP4](https://github.com/htmw/2026SA-TechDocs/raw/refs/heads/master/videos/retrospectives/sprint_1_retrospective_presentation.mp4)
-<!-- 1. Sprint 2
-    1. [YouTube]()
-    2. [MP4]() -->
+1. Sprint 2
+    1. [YouTube](https://www.youtube.com/watch?v=JLHjhfi4ORg)
+    2. [MP4](https://github.com/htmw/2026SA-TechDocs/raw/refs/heads/master/videos/retrospectives/sprint_2_retrospective_presentation.mp4)
 <!-- 1. Sprint 3
     1. [YouTube]()
-    2. [MP4]() -->
+    2. [MP4](https://github.com/htmw/2026SA-TechDocs/raw/refs/heads/master/videos/retrospectives/sprint_3_retrospective_presentation.mp4) -->
 
 
 
@@ -238,6 +238,7 @@ NutriAI is a behavior-based nutrition assistant that helps users reach a fitness
 3. [ER Diagram](https://github.com/htmw/2026SA-TechDocs/blob/master/images/diagrams/er_diagram.png)
 4. [Sequence Diagram](https://github.com/htmw/2026SA-TechDocs/blob/master/images/diagrams/sequence_diagram.png)
 5. [State Diagram](https://github.com/htmw/2026SA-TechDocs/blob/master/images/diagrams/state_diagram.png)
+6. [AI Flow Diagram](https://github.com/htmw/2026SA-TechDocs/blob/master/images/diagrams/ai_diagram.png)
 
 ***
 ## Additional Project Artifacts
