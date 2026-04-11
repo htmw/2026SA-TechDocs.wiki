@@ -249,23 +249,9 @@ NutriAI is a behavior-based nutrition assistant that helps users reach a fitness
 3. [Persona 3](https://github.com/htmw/2026SA-TechDocs/blob/master/images/personas/persona_3.png)
 
 ### User Stories
-1. Sprint 1
-    1. [PDF](https://github.com/htmw/2026SA-TechDocs/blob/master/documents/user_stories/sprint_1_user_stories.pdf)
-    2. [Excel](https://github.com/htmw/2026SA-TechDocs/raw/refs/heads/master/documents/user_stories/sprint_1_user_stories.xlsx)
-<!-- 1. Sprint 2
-    1. [PDF]()
-    2. [Excel]() -->
-<!-- 1. Sprint 3
-    1. [PDF]()
-    2. [Excel]() -->
+1. [PDF](https://github.com/htmw/2026SA-TechDocs/blob/master/documents/user_stories/sprint_1_user_stories.pdf)
+2. [Excel](https://github.com/htmw/2026SA-TechDocs/raw/refs/heads/master/documents/user_stories/sprint_1_user_stories.xlsx)
 
 ### Test Cases
-1. Sprint 1
-    1. [PDF](https://github.com/htmw/2026SA-TechDocs/blob/master/documents/test_cases/sprint_1_test_cases.pdf)
-    2. [Excel](https://github.com/htmw/2026SA-TechDocs/raw/refs/heads/master/documents/test_cases/sprint_1_test_cases.xlsx)
-<!-- 1. Sprint 2
-    1. [PDF]()
-    2. [Excel]() -->
-<!-- 1. Sprint 3
-    1. [PDF]()
-    2. [Excel]() -->
+1. [PDF](https://github.com/htmw/2026SA-TechDocs/blob/master/documents/test_cases/sprint_1_test_cases.pdf)
+2. [Excel](https://github.com/htmw/2026SA-TechDocs/raw/refs/heads/master/documents/test_cases/sprint_1_test_cases.xlsx)
