@@ -136,8 +136,8 @@ NutriAI is a behavior-based nutrition assistant that helps users reach a fitness
 2. [Word Doc]() -->
 
 ### NutriAI Technical Paper
-1. [PDF]()
-2. [Word Doc]()
+1. [PDF](https://github.com/htmw/2026SA-TechDocs/blob/master/documents/technical_paper/techdocs_technical_paper.pdf)
+2. [Word Doc](https://github.com/htmw/2026SA-TechDocs/raw/refs/heads/master/documents/technical_paper/techdocs_technical_paper.docx)
 
 # CS691 - Spring 2026 Deliverables
 
